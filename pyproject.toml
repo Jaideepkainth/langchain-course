@@ -3,10 +3,11 @@ name = "langchain-course"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
-requires-python = ">=3.8"
+requires-python = ">=3.10"
 dependencies = [
     "black>=24.8.0",
     "isort>=5.13.2",
     "langchain>=0.0.27",
+    "langchain-openai>=1.1.11",
     "python-dotenv>=1.0.1",
 ]
